@@ -10,7 +10,7 @@ Para poder ejecutar Python, se creará un virtual environemnt donde habrá que i
 
     <code>python -m venv venv_cantera</code> 
 
-Esto creará una carpeta llamanda ‘venv_cantera’ que contiene el virtual environment. Posible error: que venv no esté instalado. En este caso, instalar mediante ‘sudo apt install python3.X-venv’ (la misma terminal indicará el comando a ejecutar)
+    Esto creará una carpeta llamanda ‘venv_cantera’ que contiene el virtual environment. Posible error: que venv no esté instalado. En este caso, instalar mediante ‘sudo apt install python3.X-venv’ (la misma terminal indicará el comando a ejecutar)
 
 2.	Activar virtual environment: 
 a.	source venv_cantera /bin/activate
