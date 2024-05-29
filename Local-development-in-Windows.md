@@ -3,12 +3,11 @@ En Windows, usaremos wsl (tiene que estar instalado, es recomendable instalarlo 
 En primer lugar, ir al directorio donde se quiera hacer el proyecto (por ejemplo, en Desktop). La carpeta que contendrá todo (cantera, virtual environment y scripts); en este documento, la llamaremos _cantera_project_. Hay dos partes: 1) instalación de virtual environment y 2) instalación de cantera.
 
 
-
 # Instalación de virtual environment
 
 Para poder ejecutar Python, se creará un virtual environemnt donde habrá que instalar los distintos paquetes. Dentro de la carpeta cantera_project, haremos lo siguiente:
 1.	Crear un virtual environment de la siguiente forma: 
-a.	python -m venv venv_cantera
+1. 1. 	python -m venv venv_cantera
 
 Esto creará una carpeta llamanda ‘venv_cantera’ que contiene el virtual environment. Posible error: que venv no esté instalado. En este caso, instalar mediante ‘sudo apt install python3.X-venv’ (la misma terminal indicará el comando a ejecutar)
 
