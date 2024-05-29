@@ -10,13 +10,15 @@ Para poder ejecutar Python, se creará un virtual environemnt donde habrá que i
 
     <code>python -m venv venv_cantera</code> 
 
-    Esto creará una carpeta llamanda ‘venv_cantera’ que contiene el virtual environment. Posible error: que venv no esté instalado. En este caso, instalar mediante ‘sudo apt install python3.X-venv’ (la misma terminal indicará el comando a ejecutar)
+    Esto creará una carpeta llamanda ‘_venv_cantera_’ que contiene el virtual environment. **Posible error**: que venv no esté instalado. En este caso, instalar mediante ‘_sudo apt install python3.X-ven_v’ (la misma terminal indicará el comando a ejecutar).
 
 2.	Activar virtual environment: 
-a.	source venv_cantera /bin/activate
+
+    <code>source venv_cantera /bin/activate</code> 
 
 3.	Instalar los siguientes paquetes : 
-a.	pip install scons numpy cython wheel ruamel.yaml  pytest matplotlib
+
+    <code>pip install scons numpy cython wheel ruamel.yaml  pytest matplotlib</code> 
 
 Posible error: Defaulting to user installation because normal site-packages is not writeable. En este caso, instalar con el siguiente commando:
 python -m pip install scons numpy cython wheel ruamel.yaml  pytest matplotlib
