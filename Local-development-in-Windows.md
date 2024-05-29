@@ -24,3 +24,5 @@ Para poder ejecutar Python, se creará un virtual environemnt donde habrá que i
     <code> python -m pip install scons numpy cython wheel ruamel.yaml  pytest matplotlib</code> 
     El virtual environment ya estará listo y activado. Para desactivarlo, simplemente ejecutar ‘deactivate’. Para activarlo de nuevo, ir al punto 2.
 
+
+# Instalacion y compilación de cantera en local
