@@ -39,29 +39,40 @@ Instalaremos cantera desde un fork contenido en el usuario carlosgguil de github
     <code> mkdir cantera_real_gas_install</code> 
 
 3.	Guardaremos el path absoluto de la carpeta ‘cantera_project’, ejecutando:
-a.	pwd  
 
-El path que nos salga lo llamaremos aquí ‘path_to_cantera_project’. Lo necesitaremos para, al compilar, indicarle que la carpeta de instalación será ‘[path_to_cantera_project]/cantera_real_gas_install’. 
+    <code>pwd</code>   
+
+    El path que nos salga lo llamaremos aquí ‘_path_to_cantera_project_’. Lo necesitaremos para, al compilar, indicarle que la carpeta de instalación será ‘_[path_to_cantera_project]/cantera_real_gas_install_’. 
 
 4.	Entrar a carpeta cantera_real_gas:
-a.	cd cantera_real_gas
+
+    <code>cd cantera_real_gas</code>
 
 5.	Ejecutar:
-a.	git pull --recurse-submodules
+    <code>git pull --recurse-submodules</code>
 
-6.	Ahora, compilemos cantera con scons, para lo que tendremos primero que entrar en ‘cantera_real_gas’:
-a.	cd cantera_real_gas
-b.	scons build -j 4 prefix=[path_to_cantera_project]/cantera_real_gas_install python_package=y f90_interface=n
+6.	Ahora, compilemos cantera con _scons_, para lo que tendremos primero que entrar en ‘_cantera_real_gas_’:
 
-Esto empezará a compilar cantera,  y tardará un rato (~ 30 min).
+    <code>cd cantera_real_gas</code> 
+
+    <code>scons build -j 4 prefix=[path_to_cantera_project]/cantera_real_gas_install python_package=y f90_interface=n</code> 
+
+   Esto empezará a compilar cantera,  y tardará un rato (~ 30 min la primera vez).
 
 7.	Una vez compilado, comprobaremos los tests mediante el siguiente comando (esto también llevará un rato):
-a.	scons test
+
+    <code>scons test</code> 
 
 8.	Instalamos cantera:
-a.	scons install
-De esta forma, habremos instalado cantera en la carpeta ‘cantera_real_gas_install’. Para usarlo en un script, tendremos que, al principio de un script de Python, indicar el path donde está instalado cantera:
-import sys
-sys.path.append('[path_to_cantera_project]/cantera_real_gas_install/lib/python3.8/site-packages')
-import cantera as ct
+
+    <code>scons install</code> 
+
+De esta forma, habremos instalado cantera en la carpeta ‘_cantera_real_gas_install_’. Para usarlo en un script, tendremos que, al principio de un script de Python, indicar el path donde está instalado cantera:
+
+    <code> 
+    import sys
+    sys.path.append('[path_to_cantera_project]/cantera_real_gas_install/lib/python3.8/site-packages')
+    import cantera as ct
+    </code> 
+
 Esto importará cantera tal cual hemos compilado, pero SOLO FUNCIONARÁ dentro del virtual environment que hemos creado. Luego, cuando hagamos modificaciones, podremos recompilar cantera según los pasos 6-8.
