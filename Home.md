@@ -1,3 +1,5 @@
 Welcome to the cantera_real_gas wiki!
 
-[[Local development in windows]]
+Esta wiki dispone de las siguientes secciones:
+
+*  [[Local development in Windows]]
