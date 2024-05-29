@@ -20,7 +20,7 @@ Para poder ejecutar Python, se creará un virtual environemnt donde habrá que i
 
     <code>pip install scons numpy cython wheel ruamel.yaml  pytest matplotlib</code> 
 
-Posible error: Defaulting to user installation because normal site-packages is not writeable. En este caso, instalar con el siguiente commando:
-python -m pip install scons numpy cython wheel ruamel.yaml  pytest matplotlib
-El virtual environment ya estará listo y activado. Para desactivarlo, simplemente ejecutar ‘deactivate’. Para activarlo de nuevo, ir al punto 2.
+    **Posible error**: <code> Defaulting to user installation because normal site-packages is not writeable</code>  . En este caso, instalar con el siguiente commando: 
+    <code> python -m pip install scons numpy cython wheel ruamel.yaml  pytest matplotlib</code> 
+    El virtual environment ya estará listo y activado. Para desactivarlo, simplemente ejecutar ‘deactivate’. Para activarlo de nuevo, ir al punto 2.
 
