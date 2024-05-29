@@ -69,10 +69,10 @@ Instalaremos cantera desde un fork contenido en el usuario carlosgguil de github
 
 De esta forma, habremos instalado cantera en la carpeta ‘_cantera_real_gas_install_’. Para usarlo en un script, tendremos que, al principio de un script de Python, indicar el path donde está instalado cantera:
 
-    <code> 
+
     import sys
     sys.path.append('[path_to_cantera_project]/cantera_real_gas_install/lib/python3.8/site-packages')
     import cantera as ct
-    </code> 
+
 
 Esto importará cantera tal cual hemos compilado, pero SOLO FUNCIONARÁ dentro del virtual environment que hemos creado. Luego, cuando hagamos modificaciones, podremos recompilar cantera según los pasos 6-8.
