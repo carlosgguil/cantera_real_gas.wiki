@@ -1,0 +1,3 @@
+En Windows, usaremos wsl (tiene que estar instalado, es recomendable instalarlo con ubuntu). Tendremos que instalar también python3 (_sudo apt get python3_) y, si se desea, instar también ‘_sudo apt get python-is-python3_’ para que el comando ‘_python_’ haga referencia directamente a python3 (de hecho, si esto no se hace, todos los comandos que más adelante en esta guía comienzan por _python _se deben sustituir por _python3_).
+
+En primer lugar, ir al directorio donde se quiera hacer el proyecto (por ejemplo, en Desktop). La carpeta que contendrá todo (cantera, virtual environment y scripts); en este documento, la llamaremos _cantera_project_. Hay dos partes: 1) instalación de virtual environment y 2) instalación de cantera.
