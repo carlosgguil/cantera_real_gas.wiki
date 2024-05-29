@@ -6,8 +6,8 @@ En primer lugar, ir al directorio donde se quiera hacer el proyecto (por ejemplo
 # Instalación de virtual environment
 
 Para poder ejecutar Python, se creará un virtual environemnt donde habrá que instalar los distintos paquetes. Dentro de la carpeta cantera_project, haremos lo siguiente:
-1.	Crear un virtual environment de la siguiente forma: 
-   1. 	<code>python -m venv venv_cantera</code> 
+1. Crear un virtual environment de la siguiente forma: 
+    <code>python -m venv venv_cantera</code> 
 
 Esto creará una carpeta llamanda ‘venv_cantera’ que contiene el virtual environment. Posible error: que venv no esté instalado. En este caso, instalar mediante ‘sudo apt install python3.X-venv’ (la misma terminal indicará el comando a ejecutar)
 
