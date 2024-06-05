@@ -81,4 +81,12 @@ Esto importará cantera tal cual hemos compilado, pero SOLO FUNCIONARÁ dentro d
 
 # Actualización de python en WSL
 
-Si estás empleando windows y 
+Si estás empleando windows y ... 
+
+Pasos a seguir:
+
+1. Update package list:
+    sudo apt update
+
+2. Install dependent libraries:
+    sudo apt install build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libsqlite3-dev libreadline-dev libffi-dev curl libbz2-dev
