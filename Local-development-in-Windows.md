@@ -107,6 +107,24 @@ Pasos a seguir:
 
     <code>cd Python-3.12.0</code>
 
-6. fdas
+6. Configurar el python para compilar con las siguientes opciones:
 
     <code>./configure --enable-optimizations --enable-shared LDFLAGS="-Wl,-rpath /usr/local/lib"</code>
+
+7. Compilar:
+
+    <code>make -j 2</code>
+
+8. Instalar:
+    
+    <code>sudo make install</code>
+
+9. Comprobar que la versión es la que toca, ejecutando:
+
+    <code>python3</code>
+
+10. Para linkar el comando python a la nueva versión de python, añadir el siguiente alias dentro del .bashrc:
+
+    <code>alias python='/usr/local/bin/python3.12'</code>
+
+11. Una vez instalado, habrá que reinstalar el virtual environment y recompilar cantera como indicado en las secciones superiores.
