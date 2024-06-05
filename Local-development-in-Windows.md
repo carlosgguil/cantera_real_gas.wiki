@@ -18,7 +18,7 @@ Para poder ejecutar Python, se creará un virtual environemnt donde habrá que i
 
 3.	Instalar los siguientes paquetes : 
 
-    <code>pip install scons numpy cython wheel ruamel.yaml  pytest matplotlib</code> 
+    <code>pip install scons numpy cython wheel ruamel.yaml  pytest matplotlib setuptools</code> 
 
     **Posible error**: <code> Defaulting to user installation because normal site-packages is not writeable</code>  . En este caso, instalar con el siguiente commando: 
     <code>python -m pip install scons numpy cython wheel ruamel.yaml  pytest matplotlib</code> 
