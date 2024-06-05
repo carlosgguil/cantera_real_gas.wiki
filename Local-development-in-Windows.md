@@ -81,9 +81,7 @@ Esto importará cantera tal cual hemos compilado, pero SOLO FUNCIONARÁ dentro d
 
 # Actualización de python en WSL
 
-Si estás empleando windows y ... 
-
-Pasos a seguir:
+Si estás empleando windows con WSL y necesitas actualizar python a una versión más reciente, los pasos a seguir son:
 
 1. Actualizar los paquetes:
 
