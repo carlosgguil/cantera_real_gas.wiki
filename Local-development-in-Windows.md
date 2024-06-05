@@ -103,4 +103,10 @@ Pasos a seguir:
 
     <code>tar -xzf Python-3.12.0.tgz</code>
 
-5. fdsa
+5. Entrar al directorio de python:
+
+    <code>cd Python-3.12.0</code>
+
+6. fdas
+
+    <code>./configure --enable-optimizations --enable-shared LDFLAGS="-Wl,-rpath /usr/local/lib"</code>
