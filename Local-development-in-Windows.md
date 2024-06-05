@@ -85,8 +85,22 @@ Si estás empleando windows y ...
 
 Pasos a seguir:
 
-1. Update package list:
+1. Actualizar los paquetes:
+
     <code> sudo apt update</code> 
 
-2. Install dependent libraries:
+2. Instalar librerías dependientes:
+
     <code>sudo apt install build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libsqlite3-dev libreadline-dev libffi-dev curl libbz2-dev</code> 
+
+3. Descargar la versión de python a utilizar. Por ejemplo, para la 3.12.0:
+
+    <code>wget https://www.python.org/ftp/python/3.12.0/Python-3.12.0.tgz </code>
+
+   Donde las versiones dispoinbles se pueden ver en la web <code>https://www.python.org/ftp/python/</code>
+
+4. Descomprimir el paquete .tgx:
+
+    <code>tar -xzf Python-3.12.0.tgz</code>
+
+5. fdsa
