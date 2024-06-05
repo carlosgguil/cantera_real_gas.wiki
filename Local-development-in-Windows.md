@@ -76,3 +76,9 @@ De esta forma, habremos instalado cantera en la carpeta ‘_cantera_real_gas_ins
 
 
 Esto importará cantera tal cual hemos compilado, pero SOLO FUNCIONARÁ dentro del virtual environment que hemos creado. Luego, cuando hagamos modificaciones, podremos recompilar cantera según los pasos 6-8.
+
+
+
+# Actualización de python en WSL
+
+Si estás empleando windows y 
