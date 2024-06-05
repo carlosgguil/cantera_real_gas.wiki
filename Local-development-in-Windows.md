@@ -48,12 +48,12 @@ Instalaremos cantera desde un fork contenido en el usuario carlosgguil de github
 
     <code>cd cantera_real_gas</code>
 
-5.	Ejecutar:
+5.	Ejecutar, por si acaso:
+
     <code>git pull --recurse-submodules</code>
 
 6.	Ahora, compilemos cantera con _scons_, para lo que tendremos primero que entrar en ‘_cantera_real_gas_’:
 
-    <code>cd cantera_real_gas</code> 
 
     <code>scons build -j 4 prefix=[path_to_cantera_project]/cantera_real_gas_install python_package=y f90_interface=n</code> 
 
