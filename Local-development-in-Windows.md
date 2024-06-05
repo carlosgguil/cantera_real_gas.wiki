@@ -86,7 +86,7 @@ Si estás empleando windows y ...
 Pasos a seguir:
 
 1. Update package list:
-    sudo apt update
+    <code> sudo apt update</code> 
 
 2. Install dependent libraries:
-    sudo apt install build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libsqlite3-dev libreadline-dev libffi-dev curl libbz2-dev
+    <code>sudo apt install build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libsqlite3-dev libreadline-dev libffi-dev curl libbz2-dev</code> 
