@@ -127,4 +127,4 @@ Pasos a seguir:
 
     <code>alias python='/usr/local/bin/python3.12'</code>
 
-11. Una vez instalado, habrá que reinstalar el virtual environment y recompilar cantera como indicado en las secciones superiores.
+Una vez instalado, habrá que reinstalar el virtual environment y recompilar cantera como indicado en las secciones superiores.
