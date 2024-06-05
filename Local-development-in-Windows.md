@@ -14,7 +14,7 @@ Para poder ejecutar Python, se creará un virtual environemnt donde habrá que i
 
 2.	Activar virtual environment: 
 
-    <code>source venv_cantera /bin/activate</code> 
+    <code>source venv_cantera/bin/activate</code> 
 
 3.	Instalar los siguientes paquetes : 
 
