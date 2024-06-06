@@ -71,11 +71,10 @@ De esta forma, habremos instalado cantera en la carpeta ‘_cantera_real_gas_ins
 
 
     import sys
-    sys.path.append('[path_to_cantera_project]/cantera_real_gas_install/lib/python3.8/site-packages')
+    sys.path.append('[path_to_cantera_project]/cantera_real_gas_install/lib/python3.X/site-packages')
     import cantera as ct
 
-
-Esto importará cantera tal cual hemos compilado, pero SOLO FUNCIONARÁ dentro del virtual environment que hemos creado. Luego, cuando hagamos modificaciones, podremos recompilar cantera según los pasos 6-8.
+Donde en <code>python3.X</code> se tiene que indicar la versión de python empleada en el virtual environment. Esto importará cantera tal cual hemos compilado, pero SOLO FUNCIONARÁ dentro del virtual environment que hemos creado. Luego, cuando hagamos modificaciones, podremos recompilar cantera según los pasos 6-8.
 
 
 
